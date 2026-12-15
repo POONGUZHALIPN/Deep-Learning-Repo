@@ -1,4 +1,4 @@
-## 1. Accuracy of each activation function
+## Accuracy of each activation function
 (Hidden units = 8)
 Activation	Test Accuracy
 Sigmoid	49%
